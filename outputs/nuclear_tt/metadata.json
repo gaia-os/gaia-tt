@@ -2,8 +2,8 @@
   "tree_name": "nuclear_tt",
   "source_file": "data/nuclear_tt.json",
   "file_md5": "b345ec16326c5e1d731b8236226dc408",
-  "git_commit": "312e14d",
-  "run_timestamp_utc": "2026-12-15T21:03:05.287923+00:00",
+  "git_commit": "a807656",
+  "run_timestamp_utc": "2026-12-16T13:04:49.262855+00:00",
   "num_simulations": 100,
   "simulation_option": "option_3"
 }
